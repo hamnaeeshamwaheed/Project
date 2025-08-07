@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>OnlineMovieTicketBooking</title>
+	<link rel="icon" href="{{ url_for('static', filename='favicon-film.ico') }}">
+	<link href="{{ url_for('static', filename='bootstrap.min.css') }}" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='icons/css/all.css') }}">
+	<link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='lib/themes/default.css') }}">
+	<link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='lib/themes/default.date.css') }}">
+	<link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='lib/themes/default.time.css') }}">
+	<link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='styles.css') }}">
+	<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+	<div class="container-fluid">
+		<div class="jumbotron login-header text-center">
+			<img src="../static/b.png" width="110px" alt="">
+			<h1>DreamCinema</h1>
+			<h4>Unlock the Fun</h4>
+		</div>
+
+		<div class="jumbotron module text-center">
+			<input type="text" name="username" placeholder="Username" autocomplete="off" class="form-control mb-2">
+			<input type="password" name="password" placeholder="Password" class="form-control mb-2">
+			<button type="button" class="btn btn-danger" onclick="login()">Login</button>
+
+			<p class="mt-3">
+				Don't have an account?
+				<a href="#" class="text-primary font-weight-bold" data-toggle="modal" data-target="#signupModal">Sign up</a>
+			</p>
+			<div id="login_msg" class="text-danger mt-2"></div>
+		</div>
+	</div>
+
+	<!-- Signup Modal -->
+	<div class="modal fade" id="signupModal" tabindex="-1" role="dialog" aria-labelledby="signupModalLabel" aria-hidden="true">
+	  <div class="modal-dialog" role="document">
+	    <div class="modal-content p-3">
+	      <div class="modal-header">
+	        <h5 class="modal-title">Create Account</h5>
+	        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+	          <span>&times;</span>
+	        </button>
+	      </div>
+	      <div class="modal-body">
+	        <input type="text" id="new_username" class="form-control mb-2" placeholder="Username">
+	        <input type="email" id="new_email" class="form-control mb-2" placeholder="Email">
+	        <input type="password" id="new_password" class="form-control mb-2" placeholder="Password">
+	        <button class="btn my-signup-btn w-100" onclick="signup()">Sign Up</button>
+	        <div id="signup_msg" class="text-danger mt-2"></div>
+	      </div>
+	    </div>
+	  </div>
+	</div>
+
+	<script src="{{ url_for('static', filename='jquery.min.js') }}"></script>
+	<script src="{{ url_for('static', filename='bootstrap.bundle.min.js') }}"></script>
+	<script src="{{ url_for('static', filename='lib/picker.js') }}"></script>
+	<script src="{{ url_for('static', filename='lib/picker.date.js') }}"></script>
+	<script src="{{ url_for('static', filename='lib/picker.time.js') }}"></script>
+	<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<h4>Available Seats</h4>
+<h5>Gold</h5>
+{% for seat in goldSeats %}
+<button onClick="selectSeat({{ seat[0] }},'gold')" {{ seat[1] }}>{{ seat[0] }}</button>
+{% endfor %}
+<h5>Standard</h5>
+{% for seat in standardSeats %}
+<button onClick="selectSeat({{ seat[0] }},'standard')" {{ seat[1] }}>{{ seat[0] }}</button>
+{% endfor %}
+
+<h4>Customer Details</h4>
+<div id="customer-info-form">
+  <input type="text" id="customerName" placeholder="Full Name" required>
+  <input type="text" id="customerPhone" placeholder="Contact Number" required>
+  <input type="email" id="customerEmail" placeholder="Email (optional)">
+</div>

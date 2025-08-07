@@ -1,0 +1,36 @@
+ 
+ <button onclick="resetCashier()" class="btn btn-danger">Reset</button>
+
+<h5 style="display: inline-block; vertical-align: middle; margin-left: 25px; margin-right: 25px; margin-top: 28px; font-size: 32px; border: 3px solid #FFFFFF; padding-bottom: 6px; padding-top: 3px; padding-left: 8px; padding-right: 8px; border-radius: 20px">User</h5>
+<button onclick="location.href='./'" class="btn btn-danger">Logout</button>
+<input id="datepicker-cashier" placeholder="Pick a date">
+<div id="movies-on-date"></div>
+<div id="timings-for-movie"></div>
+<div id="available-seats"></div>
+<form id="customer-info-form" style="display: none; ">
+    <input type="text" name="customer_name" id="customerName" placeholder="Customer Name" required>
+    <input type="email" name="customer_email" id="customerEmail" placeholder="Customer Email" required>
+    <input type="tel" name="customer_phone" id="customerPhone" placeholder="Customer Phone" required>
+    
+    <!-- These hidden fields will be filled from selection  -->
+    <input type="hidden" name="showID" id="show-id">
+    <input type="hidden" name="seatNo" id="seat-no">
+    <input type="hidden" name="seatClass" id="seat-class">
+  
+    <button type="submit" class="btn btn-success">Confirm Booking</button>
+  </form>
+  
+  <div id="booking-result" style="margin-top: 20px; font-weight: bold;"></div>
+  
+  
+
+<div id="price-and-confirm"></div>
+<!-- JS Scripts -->
+<script src="{{ url_for('static', filename='jquery.min.js') }}"></script>
+<script src="{{ url_for('static', filename='bootstrap.bundle.min.js') }}"></script>
+<script src="{{ url_for('static', filename='lib/picker.js') }}"></script>
+<script src="{{ url_for('static', filename='lib/picker.date.js') }}"></script>
+<script src="{{ url_for('static', filename='lib/picker.time.js') }}"></script>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+
+
